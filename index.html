@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Component Library</title>
+    <link rel="stylesheet" href="assets/css/global.css" />
+  </head>
+  <body>
+    <header>
+      <h1>UI Component Library</h1>
+    </header>
+
+    <main class="grid" id="component-grid"></main>
+
+    <footer>
+      <h1>Designed By PTK</h1>
+    </footer>
+
+    <script type="module">
+      // Components array will be auto-injected by build.js
+      const components = [
+        {
+          name: "Badge",
+          description: "Reusable badge component",
+          path: "components/badge/playground.html",
+        },
+        {
+          name: "Button",
+          description: "Reusable button component",
+          path: "components/button/playground.html",
+        },
+        {
+          name: "Card",
+          description: "Reusable card component",
+          path: "components/card/playground.html",
+        },
+        {
+          name: "Modal",
+          description: "Reusable modal component",
+          path: "components/modal/playground.html",
+        },
+        {
+          name: "Toggle",
+          description: "Reusable toggle component",
+          path: "components/toggle/playground.html",
+        },
+        {
+          name: "Badge",
+          description: "Reusable badge component",
+          path: "components/badge/playground.html",
+        },
+        {
+          name: "Button",
+          description: "Reusable button component",
+          path: "components/button/playground.html",
+        },
+        {
+          name: "Card",
+          description: "Reusable card component",
+          path: "components/card/playground.html",
+        },
+        {
+          name: "Modal",
+          description: "Reusable modal component",
+          path: "components/modal/playground.html",
+        },
+        {
+          name: "Toggle",
+          description: "Reusable toggle component",
+          path: "components/toggle/playground.html",
+        },
+        {
+          name: "Badge",
+          description: "Reusable badge component",
+          path: "components/badge/playground.html",
+        },
+        {
+          name: "Button",
+          description: "Reusable button component",
+          path: "components/button/playground.html",
+        },
+        {
+          name: "Card",
+          description: "Reusable card component",
+          path: "components/card/playground.html",
+        },
+        {
+          name: "Modal",
+          description: "Reusable modal component",
+          path: "components/modal/playground.html",
+        },
+        {
+          name: "Toggle",
+          description: "Reusable toggle component",
+          path: "components/toggle/playground.html",
+        },
+        {
+          name: "Badge",
+          description: "Reusable badge component",
+          path: "components/badge/playground.html",
+        },
+        {
+          name: "Button",
+          description: "Reusable button component",
+          path: "components/button/playground.html",
+        },
+        {
+          name: "Card",
+          description: "Reusable card component",
+          path: "components/card/playground.html",
+        },
+        {
+          name: "Modal",
+          description: "Reusable modal component",
+          path: "components/modal/playground.html",
+        },
+        {
+          name: "Toggle",
+          description: "Reusable toggle component",
+          path: "components/toggle/playground.html",
+        },
+        {
+          name: "Badge",
+          description: "Reusable badge component",
+          path: "components/badge/playground.html",
+        },
+        {
+          name: "Button",
+          description: "Reusable button component",
+          path: "components/button/playground.html",
+        },
+        {
+          name: "Card",
+          description: "Reusable card component",
+          path: "components/card/playground.html",
+        },
+        {
+          name: "Modal",
+          description: "Reusable modal component",
+          path: "components/modal/playground.html",
+        },
+        {
+          name: "Toggle",
+          description: "Reusable toggle component",
+          path: "components/toggle/playground.html",
+        },
+        {
+          name: "Badge",
+          description: "Reusable badge component",
+          path: "components/badge/playground.html",
+        },
+        {
+          name: "Button",
+          description: "Reusable button component",
+          path: "components/button/playground.html",
+        },
+        {
+          name: "Card",
+          description: "Reusable card component",
+          path: "components/card/playground.html",
+        },
+        {
+          name: "Modal",
+          description: "Reusable modal component",
+          path: "components/modal/playground.html",
+        },
+        {
+          name: "Toggle",
+          description: "Reusable toggle component",
+          path: "components/toggle/playground.html",
+        },
+      ];
+
+      const grid = document.getElementById("component-grid");
+
+      components.forEach((comp) => {
+        const card = document.createElement("div");
+        card.className = "component-card";
+        card.innerHTML = `<h2>${comp.name}</h2><p>${comp.description}</p>`;
+        card.addEventListener(
+          "click",
+          () => (window.location.href = comp.path)
+        );
+        grid.appendChild(card);
+      });
+    </script>
+  </body>
+</html>

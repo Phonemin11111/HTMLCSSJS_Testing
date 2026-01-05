@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UI Component Library</title>
+    <link rel="stylesheet" href="assets/css/global.css" />
+  </head>
+  <body>
+    <header>
+      <h1>UI Component Library</h1>
+    </header>
+
+    <main class="grid" id="component-grid"></main>
+
+    <script type="module">
+      // Components array will be auto-injected by build.js
+      const components = {{COMPONENTS_ARRAY}};
+
+      const grid = document.getElementById("component-grid");
+
+      components.forEach((comp) => {
+      const card = document.createElement("div");
+      card.className = "component-card";
+      card.innerHTML = `<h2>${comp.name}</h2><p>${comp.description}</p>`;
+      card.addEventListener(
+      "click",
+      () => (window.location.href = comp.path)
+      );
+      grid.appendChild(card);
+      });
+    </script>
+  </body>
+</html>

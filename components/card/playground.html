@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Playground</title>
+    <link rel="stylesheet" href="card.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Card Component Playground</h1>
+    </header>
+
+    <main>
+      <div id="card-container"></div>
+      <div style="margin-top: 1rem">
+        <button id="add-card-btn">Add Dynamic Card</button>
+      </div>
+    </main>
+
+    <script type="module">
+      import { createCard } from "./card.js";
+
+      const container = document.getElementById("card-container");
+      const addCardBtn = document.getElementById("add-card-btn");
+
+      // Add initial card
+      container.appendChild(
+        createCard({ title: "Hello Card", content: "This is the first card." })
+      );
+
+      // Add dynamic card
+      addCardBtn.addEventListener("click", () => {
+        container.appendChild(
+          createCard({ title: "New Card", content: "Dynamic card added." })
+        );
+      });
+    </script>
+  </body>
+</html>

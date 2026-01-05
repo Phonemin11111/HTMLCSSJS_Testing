@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toggle Component Playground</title>
+    <link rel="stylesheet" href="toggle.css" />
+  </head>
+  <body>
+    <h2>Toggle Playground</h2>
+    <div id="toggle-container"></div>
+
+    <script type="module">
+      import { initToggle } from "./toggle.js";
+
+      // Insert toggle component
+      const container = document.getElementById("toggle-container");
+      container.innerHTML = `<div class="toggle-switch">
+      <input type="checkbox" id="toggle-input" />
+      <label for="toggle-input">Toggle</label>
+    </div>`;
+
+      initToggle();
+    </script>
+  </body>
+</html>

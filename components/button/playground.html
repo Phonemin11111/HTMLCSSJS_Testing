@@ -1,0 +1,45 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button Playground</title>
+    <link rel="stylesheet" href="button.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Button Component Playground</h1>
+    </header>
+
+    <main>
+      <div id="button-container"></div>
+      <div style="margin-top: 1rem">
+        <button id="add-btn">Add Dynamic Button</button>
+      </div>
+    </main>
+
+    <script type="module">
+      import { createButton } from "./button.js";
+
+      const container = document.getElementById("button-container");
+      const dynamicBtn = document.getElementById("add-btn");
+
+      // Add initial button
+      container.appendChild(
+        createButton({
+          text: "Click Me",
+          onClick: () => alert("Button clicked!"),
+        })
+      );
+
+      // Add dynamic button on click
+      dynamicBtn.addEventListener("click", () => {
+        container.appendChild(
+          createButton({
+            text: "New Button",
+            onClick: () => alert("New button clicked!"),
+          })
+        );
+      });
+    </script>
+  </body>
+</html>

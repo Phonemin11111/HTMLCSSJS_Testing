@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal Playground</title>
+    <link rel="stylesheet" href="modal.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Modal Component Playground</h1>
+    </header>
+
+    <main>
+      <button id="open-modal-btn">Open Modal</button>
+    </main>
+
+    <script type="module">
+      import { createModal } from "./modal.js";
+
+      const openModalBtn = document.getElementById("open-modal-btn");
+      openModalBtn.addEventListener("click", () => {
+        createModal({
+          title: "Hello Modal",
+          content: "This modal is reusable and dynamic.",
+        });
+      });
+    </script>
+  </body>
+</html>
